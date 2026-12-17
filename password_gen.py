@@ -2,11 +2,11 @@ import secrets
 import string
 
 
-def generate_password(lenght=16):
+def generate_password(length=16):
     # Создание набора из букв, цифр и спецсимволов для генерации.
     alphabet = string.ascii_letters + string.digits + "!@#$&*"
     # Генерация безопасного (сложного) пароля.
-    password = "".join(secrets.choice(alphabet) for _ in range(lenght))
+    password = "".join(secrets.choice(alphabet) for _ in range(length))
     return password
 
 
