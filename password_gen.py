@@ -5,7 +5,7 @@ import string
 def generate_password(lenght=16):
     # Создание набора из букв, цифр и спецсимволов для генерации.
     alphabet = string.ascii_letters + string.digits + "!@#$&*"
-    # Генерация безопасного (сложного пароля).
+    # Генерация безопасного (сложного) пароля.
     password = "".join(secrets.choice(alphabet) for _ in range(lenght))
     return password
 
